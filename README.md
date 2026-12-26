@@ -1,11 +1,12 @@
 # Startup Expansion Analysis | Power BI
-A sales and marketing analysis project using Power Query and Power BI to explore store revenue, profit, marketing efficiency, and expansion across US states and cities.
+A sales and marketing analysis project using Power Query and Power BI to explore store revenue, profit after marketing spend, marketing efficiency, and expansion across US states and cities.
 
 ## Problem
-The project analyzes store data across two sales regions to understand where profit comes from, how efficiently marketing budgets are used, and how new stores compare with old ones.
+The project analyzes store data across two sales regions to understand where profit after marketing spend comes from, how efficiently marketing budgets are used, and how new stores compare with old ones.
 
 ## Data Source
-[GitHub – StartUP Expansion](https://github.com/saksham1998/StartUP-Expansion)
+[StartUP-Expansion dataset on GitHub](https://github.com/saksham1998/StartUP-Expansion)
+
 The dataset contains **150 store records** across 35 states.
 
 ## Tools
@@ -17,7 +18,7 @@ The dataset contains **150 store records** across 35 states.
 1. **Data Cleaning & Preparation**
    - Loaded the Excel file using Power Query.
    - Set the correct data types.
-   - Added a Profit column (Revenue - Marketing Spend).
+   - Added a Profit column (Revenue - Marketing Spend). In this project, "profit" means profit after marketing spend only.
 
 2. **Calculated Columns**
    - City State
@@ -26,7 +27,7 @@ The dataset contains **150 store records** across 35 states.
 3. **DAX Measures**
    - Total Stores
    - New Stores
-   - ROMS Ratio (profit per 1 USD of marketing spend)
+   - ROMS Ratio (profit after marketing per 1 USD of marketing spend)
    - State ROMS (states with 3+ stores)
 
 4. **Dashboard Development**
@@ -54,8 +55,8 @@ The dataset contains **150 store records** across 35 states.
 ![Marketing Analysis](images/05-marketing.PNG)
 
 ## Key Results
-- Total revenue reached approximately **5.90M**, with a profit of **5.46M** after marketing spend.
-- Every 1 USD of marketing spend returned about **12.6 USD** of profit.
+- Total revenue reached approximately **5.90M USD**, with **5.46M USD** remaining after marketing spend.
+- Every 1 USD of marketing spend returned about **12.6 USD** of profit after marketing.
 - Region 2 generated 3.05M profit (86 stores), and Region 1 generated 2.41M (64 stores).
 - California recorded the highest profit (1.39M), followed by Texas (590K) and Florida (444K).
 - Among states with 3+ stores, New York (18.0x) and Michigan (17.7x) had the highest ROMS.
